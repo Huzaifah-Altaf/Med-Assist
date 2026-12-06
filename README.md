@@ -1,4 +1,4 @@
-# Med-Assist
+# MedAssist
 
 **An AI-based clinical decision support system for disease prediction and drug-interaction checking.**
  
