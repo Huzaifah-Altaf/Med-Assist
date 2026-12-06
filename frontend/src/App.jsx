@@ -543,7 +543,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#top" aria-label="MedAssist home">
           <span className="brand-mark"><Icon name="activity" size={23} strokeWidth={2.2} /></span>
-          <span className="brand-copy"><strong>MedAssist</strong><small>Clinical intelligence</small></span>
+          <span className="brand-copy"><strong>MedAssist</strong><small>Clinical Decision Support System</small></span>
         </a>
         <div className="topbar-meta">
            <span className="system-status"><i /> Workspace ready</span>
